@@ -132,3 +132,11 @@ mcp_servers:
       type: header
       headers:
         X-Api-Key: YOUR_SERPLY_API_KEY
+  - type: remote
+    name: floo
+    url: https://api.getfloo.com/mcp
+    description: Build and run production web apps with your agent, with hosting, Postgres, auth, scheduled jobs and storage.
+    auth:
+      type: header
+      headers:
+        Authorization: Bearer YOUR_FLOO_API_KEY
